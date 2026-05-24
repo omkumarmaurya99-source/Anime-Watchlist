@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Attack on Titan",
+    "genres": ["Action", "Dark Fantasy", "Drama"],
+    "episodeCount": 89,
+    "rating": 9.0,
+    "year": 2013,
+    "status": "Completed",
+    "image": "/images/aot.png"
+  },
+  {
+    "id": "2",
+    "title": "Death Note",
+    "genres": ["Mystery", "Psychological", "Supernatural"],
+    "episodeCount": 37,
+    "rating": 8.9,
+    "year": 2006,
+    "status": "Completed",
+    "image": "/images/deathnote.png"
+  },
+  {
+    "id": "3",
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "genres": ["Adventure", "Dark Fantasy", "Steampunk"],
+    "episodeCount": 64,
+    "rating": 9.2,
+    "year": 2009,
+    "status": "Completed",
+    "image": "/images/fma.png"
+  },
+  {
+    "id": "4",
+    "title": "One Punch Man",
+    "genres": ["Action", "Comedy", "Superhero"],
+    "episodeCount": 24,
+    "rating": 8.7,
+    "year": 2015,
+    "status": "Completed",
+    "image": "/images/opm.png"
+  },
+  {
+    "id": "5",
+    "title": "Demon Slayer",
+    "genres": ["Action", "Dark Fantasy", "Martial Arts"],
+    "episodeCount": 55,
+    "rating": 8.6,
+    "year": 2019,
+    "status": "Ongoing",
+    "image": "/images/demonslayer.png"
+  },
+  {
+    "id": "6",
+    "title": "Jujutsu Kaisen",
+    "genres": ["Action", "Dark Fantasy", "Supernatural"],
+    "episodeCount": 47,
+    "rating": 8.8,
+    "year": 2020,
+    "status": "Ongoing",
+    "image": "/images/jjk.png"
+  }
+]
